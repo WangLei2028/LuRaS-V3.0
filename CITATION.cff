@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the LuRaS methods paper and the version of the code used."
+title: "LuRaS V3.0: Luminosity Ratio Sensing for lensed quasar photometry"
+type: software
+version: "3.0.0"
+authors:
+  - family-names: Wang
+    given-names: Lei
+  - family-names: Neira
+    given-names: Favio
+  - family-names: Hu
+    given-names: Bin
+  - family-names: Li
+    given-names: Guoliang
+  - family-names: Courbin
+    given-names: Frédéric
+  - family-names: Dux
+    given-names: Frédéric
+  - family-names: Dong
+    given-names: Jiang
+  - family-names: Vernardos
+    given-names: Georgios
+
+license: MIT
+repository-code: "https://github.com/WangLei2028/LuRaS-V3.0"

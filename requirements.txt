@@ -1,0 +1,5 @@
+numpy>=2.2
+scipy>=1.16
+astropy>=7.2
+drizzle>=2.1.1
+photutils>=3.0
